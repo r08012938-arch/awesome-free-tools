@@ -31,7 +31,7 @@ No spam. No pirated software. No affiliate links.
 
 ## 📱 Mobile
 
-- Add useful free mobile apps here.
+- [JLPT Read](https://jlptread.com/app) — Free Japanese graded reading app (iOS & Android) for JLPT N5–N1 with furigana, story audio, kanji stroke order, and 6-language translations.
 
 ## 🤝 Contributing
 
