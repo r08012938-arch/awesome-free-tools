@@ -28,6 +28,7 @@ No spam. No pirated software. No affiliate links.
 ## 🛠️ Productivity
 
 - [Notion](https://www.notion.so/) — Notes, documentation, and productivity workspace.
+- [Seller Tool Shed Inventory Spreadsheet](https://sellertoolshed.com/inventory-spreadsheet-template/) — Generate a stock tracking sheet for items, costs and reorder levels.
 
 ## 📱 Mobile
 
