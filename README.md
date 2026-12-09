@@ -28,6 +28,7 @@ No spam. No pirated software. No affiliate links.
 ## 🛠️ Productivity
 
 - [Notion](https://www.notion.so/) — Notes, documentation, and productivity workspace.
+- [Device Tool Shed Microphone Test](https://devicetoolshed.com/mic-test/) — Check microphone levels in the browser before recording or joining a call.
 
 ## 📱 Mobile
 
