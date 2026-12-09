@@ -20,6 +20,7 @@ No spam. No pirated software. No affiliate links.
 
 - [Figma](https://www.figma.com/) — Collaborative design and prototyping.
 - [Canva](https://www.canva.com/) — Online design and visual creation.
+- [Photo Tool Shed Color Palette Generator](https://phototoolshed.com/color-palette-generator/) — Extract a set of colors from a reference image in the browser.
 
 ## 📚 Education
 
