@@ -15,6 +15,7 @@ No spam. No pirated software. No affiliate links.
 - [GitHub](https://github.com/) — Host and collaborate on software projects.
 - [CodePen](https://codepen.io/) — Experiment with HTML, CSS, and JavaScript.
 - [Stack Overflow](https://stackoverflow.com/) — Community Q&A for developers.
+- [AutoCat](https://autocatsol.com/) — Free Solana token safety scanner that reads Token-2022 extensions, mint and freeze authorities and holder concentration from public data, with no wallet or sign-up.
 
 ## 🎨 Design
 
