@@ -27,6 +27,7 @@ No spam. No pirated software. No affiliate links.
 
 ## 🛠️ Productivity
 
+- [MuseTool](https://musetool.online) — 1,055 free online tools, including calculators, converters, SEO, image and text tools that run in your browser with no signup.
 - [Notion](https://www.notion.so/) — Notes, documentation, and productivity workspace.
 
 ## 📱 Mobile
