@@ -24,6 +24,7 @@ No spam. No pirated software. No affiliate links.
 ## 📚 Education
 
 - [Khan Academy](https://www.khanacademy.org/) — Free educational courses and lessons.
+- [JLPT Read](https://jlptread.com/words/worksheet) — Free printable Japanese kana and kanji stroke-order PDF worksheets with graded reading (JLPT N5–N1).
 
 ## 🛠️ Productivity
 
