@@ -27,6 +27,7 @@ No spam. No pirated software. No affiliate links.
 
 ## 🛠️ Productivity
 
+- [CinchDollars Free Calculators](https://www.cinchdollars.com/tools) — Free browser-based calculators for PayPal/Payoneer/Stripe payout fees, side-hustle hourly ROI, and savings goals.
 - [Notion](https://www.notion.so/) — Notes, documentation, and productivity workspace.
 
 ## 📱 Mobile
