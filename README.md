@@ -28,6 +28,7 @@ No spam. No pirated software. No affiliate links.
 ## 🛠️ Productivity
 
 - [Notion](https://www.notion.so/) — Notes, documentation, and productivity workspace.
+- [ReMynd](https://remyndai.com/) — macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 
 ## 📱 Mobile
 
